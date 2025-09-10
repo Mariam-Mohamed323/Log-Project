@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/media.css">
+</head>
+<body>
+    <section class="form-page">
+        <div class="container">
+            <div class="form  rounded-2 m-auto text-center my-5" >
+                <h3 class="titillium fw-500 main-clr fs-1 lh-48 pt-5 pb-3">Smart Login System</h3>
+                <input type="text" class="d-none mb-3 py-2 m-auto form-control " id="userName" placeholder="Enter your name">
+                <input type="email" class="mb-3 py-2 m-auto form-control " id="loginEmail" placeholder="Enter your email">
+                <input type="password" class="mb-3 py-2 m-auto form-control " id="loginPassword" placeholder="Enter your password">
+                
+                <p id="firstErr" class="text-danger titillium pb-3 d-none">All inputs is required</p>
+                <p id="secErr" class="text-danger titillium pb-3 d-none">incorrect email or password</p>
+                
+                <button class="login rounded-2 py-2 sans mt-3" id="loginBtn" >Login</button>
+                <button class="login d-none rounded-2 py-2 sans mt-3" id="signUpBtn" >Sign Up</button>
+                <p id="firstPar" class="text-white sans mt-3 pb-5">Don’t have an account? <a id="signupBtnA" class="ps-1 sans" href=""> Sign Up</a></p>
+                <p id="secPar" class="text-white sans mt-3 pb-5 d-none">You have an account?  <a id="signinBtnA" class="ps-1 sans" href=""> Signin</a></p>
+                </div>
+
+
+                
+            </div>
+    </section>
+    <section class="content-page d-none">
+        <div class="main-page m-auto">
+            <div class="container">
+                <div class="header d-flex justify-content-between align-items-center w-75 m-auto ">
+                    <p class="text-white fs-5 pt-3">SMART LOGIN</p>
+                    <button id="logoutBtn" class="logout border border-1 border-warning py-1 px-2 fs-6 rounded-1">Logout</button>
+                </div>
+            </div>
+            
+        </div>
+        <div class="content ">
+            <p id="welcomeMsg" class="m-auto fw-500 fs-1 main-clr py-5 rounded-2">Welcome</p>
+        </div>
+    </section>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
